@@ -31,4 +31,4 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Vercel
 
-https://picces04.github.io/TodoList2/
+https://todo-list-seven-blue-29.vercel.app/
